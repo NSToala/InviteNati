@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>¡Yujujui! Cumpleaños de Natalia Ramirez Salado</title>
+  <meta property="og:title" content="¡Yujujui! Estás invitado al cumpleaños de Natalia">
+  <meta property="og:description" content="Domingo 10 de enero de 2027 · Unidad Deportiva Soraya Jiménez">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+  <div class="floaters" id="floaters" aria-hidden="true"></div>
+  <div class="confetti" id="confetti" aria-hidden="true"></div>
+
+  <!-- Pantalla de apertura -->
+  <section class="intro" id="intro">
+    <p class="intro-yuju">¡Yujujui!</p>
+    <p class="intro-sub">Natalia te manda una invitación</p>
+    <button class="gift" id="openBtn" type="button" aria-label="Abrir la invitación">
+      <span class="gift-emoji">🎁</span>
+      <span class="gift-text">¡Toca para abrir!</span>
+    </button>
+  </section>
+
+  <!-- Botón de festejo (fijo arriba) -->
+  <div class="topbar" id="topbar" hidden>
+    <button class="party" id="partyBtn" type="button">🎈 ¡Toca para festejar! 🎈</button>
+  </div>
+
+  <!-- Invitación -->
+  <main class="invite" id="invite" hidden>
+    <header class="hero pop" style="--d:0">
+      <p class="chip">🎉 Fiesta de Naty 🎉</p>
+      <p class="small">Estás invitado al cumpleaños de</p>
+      <h1 aria-label="Natalia">
+        <span class="letter" aria-hidden="true">N</span><span class="letter" aria-hidden="true">a</span><span class="letter" aria-hidden="true">t</span><span class="letter" aria-hidden="true">a</span><span class="letter" aria-hidden="true">l</span><span class="letter" aria-hidden="true">i</span><span class="letter" aria-hidden="true">a</span>
+      </h1>
+      <p class="surname">Ramirez Salado</p>
+    </header>
+
+    <section class="when pop" style="--d:1">
+      <div class="date-badge" aria-label="Domingo 10 de enero de 2027">
+        <span class="dow">Domingo</span>
+        <span class="day">10</span>
+        <span class="month">Enero 2027</span>
+      </div>
+      <p class="time">🕓 <span id="timeText"></span></p>
+    </section>
+
+    <section class="countdown-wrap pop" style="--d:2">
+      <h2>⏳ ¡Faltan!</h2>
+      <div class="countdown" id="countdown" aria-live="off">
+        <div class="t1"><b id="cdD">0</b><span>días</span></div>
+        <div class="t2"><b id="cdH">0</b><span>horas</span></div>
+        <div class="t3"><b id="cdM">0</b><span>min</span></div>
+        <div class="t4"><b id="cdS">0</b><span>seg</span></div>
+      </div>
+    </section>
+
+    <section class="place pop" style="--d:3">
+      <h2>📍 ¿Dónde?</h2>
+      <address>
+        Unidad Deportiva Soraya Jiménez,<br>
+        Manzana 048, 56508 Los Reyes Acaquilpan, Méx.
+      </address>
+      <a class="btn btn-yellow" id="mapLink" target="_blank" rel="noopener">🗺️ Ver en el mapa</a>
+    </section>
+
+    <section class="reminder pop" style="--d:4">
+      <h2>🔔 ¡No se te olvide!</h2>
+      <p class="hint">Agrégalo a tu calendario con recordatorio</p>
+      <div class="buttons">
+        <a class="btn btn-blue" id="googleCal" target="_blank" rel="noopener">Google Calendar</a>
+        <a class="btn btn-pink" id="icsApple" href="#">Apple / iCal</a>
+        <a class="btn btn-teal" id="outlookCal" target="_blank" rel="noopener">Outlook</a>
+        <a class="btn btn-white" id="icsFile" href="#">Descargar .ics</a>
+      </div>
+    </section>
+
+    <footer class="footer pop" style="--d:5">
+      <p>¡Te esperamos para cantar, bailar y celebrar juntos!</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
